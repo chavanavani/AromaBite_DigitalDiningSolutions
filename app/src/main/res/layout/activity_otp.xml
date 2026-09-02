@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F8F4EE">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Back -->
+
+        <TextView
+            android:id="@+id/changeNumberText"
+            android:layout_width="wrap_content"
+            android:layout_height="45dp"
+            android:gravity="center_vertical"
+            android:text="‹  Change number"
+            android:textColor="#6F4B37"
+            android:textSize="15sp"
+            android:clickable="true"
+            android:focusable="true" />
+
+
+        <!-- Branding -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="20dp"
+            android:paddingBottom="24dp">
+
+            <TextView
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:gravity="center"
+                android:text="✦"
+                android:textColor="#9A5B35"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:background="@drawable/rounded_logo"
+                android:elevation="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="AROMABITE"
+                android:textColor="#2D211B"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.10" />
+
+        </LinearLayout>
+
+
+        <!-- OTP Card -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:background="@drawable/login_card"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Verify it's you"
+                android:textColor="#2D211B"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:text="Enter the 4-digit verification code sent to"
+                android:textColor="#806F63"
+                android:textSize="14sp" />
+
+            <!-- Dynamic Phone -->
+
+            <TextView
+                android:id="@+id/phoneText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="+91 0000000000"
+                android:textColor="#9A5B35"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+
+            <!-- OTP Input -->
+
+            <EditText
+                android:id="@+id/otpInput"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:layout_marginTop="28dp"
+                android:gravity="center"
+                android:hint="•  •  •  •"
+                android:inputType="number"
+                android:maxLength="4"
+                android:letterSpacing="0.35"
+                android:textColor="#2D211B"
+                android:textColorHint="#B5A79D"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:background="@drawable/otp_background"
+                android:padding="0dp" />
+
+
+            <!-- Demo OTP -->
+
+            <TextView
+                android:id="@+id/showOtp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="Demo OTP: 0000"
+                android:textColor="#A05A32"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+
+            <!-- Verify -->
+
+            <Button
+                android:id="@+id/verifyBtn"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="20dp"
+                android:text="Verify &amp; Continue  →"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:background="@drawable/primary_button"
+                android:elevation="3dp" />
+
+
+            <!-- Resend -->
+
+            <TextView
+                android:id="@+id/resendText"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="Didn't receive the code?  Resend OTP"
+                android:textColor="#9A5B35"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:clickable="true"
+                android:focusable="true" />
+
+        </LinearLayout>
+
+
+        <!-- Security Message -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:gravity="center"
+            android:text="🔒 Your account is protected with OTP verification"
+            android:textColor="#9B897B"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</ScrollView>

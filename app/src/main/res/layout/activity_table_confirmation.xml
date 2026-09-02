@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#FFF9F4">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TABLE SELECTED"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#C96B3B"/>
+
+    <TextView
+        android:id="@+id/tableText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="T01"
+        android:textSize="52sp"
+        android:textStyle="bold"
+        android:textColor="#241A16"/>
+
+    <TextView
+        android:id="@+id/userText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Perfect! Your table is ready."
+        android:textSize="15sp"
+        android:textColor="#777777"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="You can now explore our menu and place your order directly from your phone."
+        android:textSize="14sp"
+        android:textColor="#8A7D77"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/continueMenuBtn"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="35dp"
+        android:text="CONTINUE TO MENU"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#C96B3B"/>
+
+    <Button
+        android:id="@+id/changeTableBtn"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="8dp"
+        android:text="CHANGE TABLE"
+        android:textColor="#C96B3B"
+        android:backgroundTint="#FFFFFF"/>
+
+</LinearLayout>

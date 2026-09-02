@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <!-- ============================= -->
+    <!-- TOOLBAR -->
+    <!-- ============================= -->
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#D16B3A"
+        android:title="Your Order"
+        android:titleTextColor="@android:color/white"
+        app:navigationIcon="@android:drawable/ic_media_previous"/>
+
+
+    <!-- ============================= -->
+    <!-- MAIN SCROLL AREA -->
+    <!-- ============================= -->
+
+    <ScrollView
+        android:id="@+id/orderScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/toolbar"
+        android:layout_above="@id/bookBtn"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+
+            <!-- ============================= -->
+            <!-- EMPTY CART MESSAGE -->
+            <!-- ============================= -->
+
+            <TextView
+                android:id="@+id/emptyText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Your order is empty"
+                android:textColor="#777777"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:padding="30dp"
+                android:visibility="gone"/>
+
+
+            <!-- ============================= -->
+            <!-- ORDER ITEMS -->
+            <!-- ============================= -->
+
+            <LinearLayout
+                android:id="@+id/container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+
+            <!-- ============================= -->
+            <!-- TOTAL ITEMS -->
+            <!-- ============================= -->
+
+            <TextView
+                android:id="@+id/totalItemsText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Total Items: 0"
+                android:textColor="#241A16"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:padding="8dp"/>
+
+
+            <!-- ============================= -->
+            <!-- SUBTOTAL -->
+            <!-- ============================= -->
+
+            <TextView
+                android:id="@+id/totalAmountText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Subtotal: ₹0.00"
+                android:textColor="#241A16"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:padding="8dp"/>
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+    <!-- ============================= -->
+    <!-- PLACE ORDER BUTTON -->
+    <!-- ============================= -->
+
+    <Button
+        android:id="@+id/bookBtn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="10dp"
+        android:backgroundTint="#D16B3A"
+        android:text="Place Order"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+</RelativeLayout>

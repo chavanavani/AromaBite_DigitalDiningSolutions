@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F3EC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <!-- HEADER -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center_vertical">
+
+            <Button
+                android:id="@+id/backBtn"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:text="‹"
+                android:textSize="30sp"
+                android:textColor="#8B4E2B"
+                android:backgroundTint="#E8D7C0" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="12dp"
+                android:text="MY ACTIVITY"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#18130F" />
+
+        </LinearLayout>
+
+
+        <!-- ORDER INFORMATION -->
+
+        <TextView
+            android:id="@+id/orderInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:padding="18dp"
+            android:text="Your order"
+            android:textSize="16sp"
+            android:textColor="#604A3A"
+            android:background="#FFFFFF" />
+
+
+        <!-- CURRENT STATUS -->
+
+        <TextView
+            android:id="@+id/statusTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Order Placed"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#8B4E2B" />
+
+        <TextView
+            android:id="@+id/statusDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Your order has been received."
+            android:textSize="14sp"
+            android:textColor="#766C63" />
+
+
+        <!-- PROCESSING TIMELINE -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="30dp"
+            android:padding="20dp"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ORDER PROGRESS"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#95613F"
+                android:letterSpacing="0.08" />
+
+            <TextView
+                android:id="@+id/step1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="● Order Placed"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#8B4E2B" />
+
+            <TextView
+                android:id="@+id/step2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="○ Order Confirmed"
+                android:textSize="17sp"
+                android:textColor="#9A8D83" />
+
+            <TextView
+                android:id="@+id/step3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="○ Preparing Your Food"
+                android:textSize="17sp"
+                android:textColor="#9A8D83" />
+
+            <TextView
+                android:id="@+id/step4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="○ Order Ready"
+                android:textSize="17sp"
+                android:textColor="#9A8D83" />
+
+            <TextView
+                android:id="@+id/step5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="○ Completed"
+                android:textSize="17sp"
+                android:textColor="#9A8D83" />
+
+        </LinearLayout>
+
+
+        <!-- FOOTER -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="AromaBite • Dine smarter • Enjoy better"
+            android:textSize="11sp"
+            android:textColor="#8B796B"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+</ScrollView>

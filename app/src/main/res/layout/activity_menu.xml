@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF9F4">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:paddingTop="25dp"
+            android:paddingBottom="30dp">
+
+            <!-- HEADER -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="AROMABITE"
+                        android:textColor="#241A16"
+                        android:textSize="28sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Digital Dining"
+                        android:textColor="#8A7D77"
+                        android:textSize="13sp"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/cartIcon"
+                    android:layout_width="62dp"
+                    android:layout_height="62dp"
+                    android:gravity="center"
+                    android:text="🛒"
+                    android:textSize="27sp"
+                    android:background="#F2E3D7"/>
+
+            </LinearLayout>
+
+
+            <!-- TITLE -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="55dp"
+                android:text="What are you craving?"
+                android:textColor="#241A16"
+                android:textSize="30sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Choose something delicious for your table"
+                android:textColor="#8A7D77"
+                android:textSize="15sp"/>
+
+
+            <!-- SEARCH -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:layout_marginTop="28dp"
+                android:gravity="center_vertical"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:background="#FFFFFF"
+                android:elevation="2dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⌕"
+                    android:textColor="#241A16"
+                    android:textSize="30sp"/>
+
+                <EditText
+                    android:id="@+id/searchDish"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="10dp"
+                    android:background="@android:color/transparent"
+                    android:hint="Search dishes..."
+                    android:textColor="#241A16"
+                    android:textColorHint="#8A7D77"
+                    android:textSize="16sp"
+                    android:singleLine="true"/>
+
+            </LinearLayout>
+
+
+            <!-- CATEGORY TITLE -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="45dp"
+                android:text="Explore Categories"
+                android:textColor="#241A16"
+                android:textSize="25sp"
+                android:textStyle="bold"/>
+
+
+            <!-- ROW 1 -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnStarters"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="🥗\nStarters"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+                <Button
+                    android:id="@+id/btnSoups"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:text="🍲\nSoups"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+                <Button
+                    android:id="@+id/btnSalads"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="🥬\nSalads"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+            </LinearLayout>
+
+
+            <!-- ROW 2 -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnPasta"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="🍝\nPasta"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+                <Button
+                    android:id="@+id/btnChinese"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:text="🥢\nChinese"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+                <Button
+                    android:id="@+id/btnIndian"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="🍛\nIndian"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+            </LinearLayout>
+
+
+            <!-- ROW 3 -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnRice"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="🍚\nRice"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+                <Button
+                    android:id="@+id/btnDesserts"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:text="🍰\nDesserts"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+                <Button
+                    android:id="@+id/btnDrinks"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="🥤\nDrinks"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+            </LinearLayout>
+
+
+            <!-- ROW 4 -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnFusion"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="✨\nFusion"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+                <Button
+                    android:id="@+id/btnBreads"
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"
+                    android:text="🥖\nBreads"
+                    android:textColor="#241A16"
+                    android:textSize="16sp"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#F1E1D4"/>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="125dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"/>
+
+            </LinearLayout>
+
+
+            <!-- POPULAR -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="55dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Popular at AromaBite"
+                    android:textColor="#241A16"
+                    android:textSize="24sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/viewAllSignatures"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="View all →"
+                    android:textColor="#241A16"
+                    android:textSize="15sp"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+
+
+            <!-- SIGNATURE CARD -->
+
+            <LinearLayout
+                android:id="@+id/signatureCard"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:layout_marginTop="22dp"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="#2B211C"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⭐ CHEF'S SPECIAL"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:text="AromaBite Signature Collection"
+                    android:textColor="#FFFFFF"
+                    android:textSize="22sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Our chef's specially crafted dishes"
+                    android:textColor="#E8DDD7"
+                    android:textSize="14sp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+    <!-- BOTTOM ORDER BAR -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="28dp"
+        android:paddingEnd="22dp"
+        android:background="#FFFFFF"
+        android:elevation="10dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/itemsCount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 items"
+                android:textColor="#241A16"
+                android:textSize="16sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your table order"
+                android:textColor="#8A7D77"
+                android:textSize="12sp"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/goToOrder"
+            android:layout_width="145dp"
+            android:layout_height="52dp"
+            android:text="View Order  →"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:backgroundTint="#C96B3B"/>
+
+    </LinearLayout>
+
+</LinearLayout>

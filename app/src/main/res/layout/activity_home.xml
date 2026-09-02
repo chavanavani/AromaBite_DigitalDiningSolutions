@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F7F3EC"
+    android:paddingStart="22dp"
+    android:paddingEnd="22dp"
+    android:paddingTop="18dp"
+    android:paddingBottom="12dp">
+
+    <!-- ================= HEADER ================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <!-- LOGO -->
+
+        <LinearLayout
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:gravity="center"
+            android:background="#E8D7C0">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✦"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#8A4B28" />
+
+        </LinearLayout>
+
+        <!-- BRAND -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="13dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AROMABITE"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="#18130F"
+                android:letterSpacing="0.06" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DIGITAL DINING"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:textColor="#95613F"
+                android:letterSpacing="0.16" />
+
+        </LinearLayout>
+
+        <!-- PROFILE -->
+
+        <ImageView
+            android:id="@+id/profileIcon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:padding="12dp"
+            android:background="#E8D7C0"
+            android:src="@android:drawable/ic_menu_myplaces"
+            android:contentDescription="Profile" />
+
+    </LinearLayout>
+
+
+    <!-- ================= WELCOME ================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="105dp"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/welcomeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome back"
+            android:textSize="15sp"
+            android:textColor="#766C63" />
+
+        <TextView
+            android:id="@+id/userName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Shravni Chavan"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#17120F"
+            android:layout_marginTop="2dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CHOOSE YOUR DINING EXPERIENCE"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#9A6745"
+            android:letterSpacing="0.08"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+
+
+    <!-- ================= DINE NOW ================= -->
+
+    <LinearLayout
+        android:id="@+id/dineNowBtn"
+        android:layout_width="match_parent"
+        android:layout_height="175dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="18dp"
+        android:background="#8B4E2B"
+        android:elevation="7dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <!-- ICON -->
+
+        <LinearLayout
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:gravity="center"
+            android:background="#A96843">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍽"
+                android:textSize="34sp" />
+
+        </LinearLayout>
+
+        <!-- TEXT -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="17dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DINE NOW"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="I'm already at AromaBite"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#FFF0E5"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Choose a table and order directly"
+                android:textSize="12sp"
+                android:textColor="#F5DCCE"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="START DINING"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp" />
+
+        </LinearLayout>
+
+        <!-- ARROW -->
+
+        <TextView
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:gravity="center"
+            android:text="→"
+            android:textSize="25sp"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+
+    <!-- ================= PLAN VISIT ================= -->
+
+    <LinearLayout
+        android:id="@+id/planVisitBtn"
+        android:layout_width="match_parent"
+        android:layout_height="175dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="18dp"
+        android:layout_marginTop="13dp"
+        android:background="#E9D7C0"
+        android:elevation="6dp"
+        android:clickable="true"
+        android:focusable="true">
+
+        <!-- ICON -->
+
+        <LinearLayout
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:gravity="center"
+            android:background="#F7EDE1">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🪑"
+                android:textSize="34sp" />
+
+        </LinearLayout>
+
+        <!-- TEXT -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="17dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PLAN YOUR VISIT"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#35251C" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Coming to AromaBite later?"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#604A3A"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reserve your table before you arrive"
+                android:textSize="12sp"
+                android:textColor="#725C4D"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RESERVE TABLE"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:textColor="#8B4E2B"
+                android:layout_marginTop="12dp" />
+
+        </LinearLayout>
+
+        <!-- ARROW -->
+
+        <TextView
+            android:layout_width="35dp"
+            android:layout_height="35dp"
+            android:gravity="center"
+            android:text="→"
+            android:textSize="25sp"
+            android:textColor="#8B4E2B" />
+
+    </LinearLayout>
+
+
+    <!-- ================= QUICK ACCESS ================= -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="QUICK ACCESS"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#806452"
+        android:letterSpacing="0.10"
+        android:layout_marginTop="18dp"
+        android:layout_marginBottom="8dp" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="92dp"
+        android:orientation="horizontal">
+
+        <!-- MENU -->
+
+        <LinearLayout
+            android:id="@+id/exploreMenuBtn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="17dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:gravity="center"
+                android:text="🍴"
+                android:textSize="24sp"
+                android:background="#F2E6D8" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MENU"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#292019"
+                android:layout_marginStart="10dp" />
+
+        </LinearLayout>
+
+
+        <!-- ACTIVITY -->
+
+        <LinearLayout
+            android:id="@+id/historyBtn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="17dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginStart="10dp">
+
+            <TextView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:gravity="center"
+                android:text="📋"
+                android:textSize="22sp"
+                android:background="#F2E6D8" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ACTIVITY"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#292019"
+                android:layout_marginStart="10dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <!-- FOOTER -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dine smarter  •  Enjoy better"
+        android:textSize="11sp"
+        android:textColor="#8B796B"
+        android:gravity="center"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
